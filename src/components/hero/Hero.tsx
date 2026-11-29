@@ -6,8 +6,18 @@ import { brand, logoPaths } from "@/lib/brand";
 export function Hero() {
   return (
     <section className="relative overflow-hidden bg-[#1A1A2E]">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-[#9B1B1B]/30 via-transparent to-transparent" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_var(--tw-gradient-stops))] from-[#C9A227]/15 via-transparent to-transparent" />
+      {/* Background image */}
+      <div className="absolute inset-0">
+        <Image
+          src="/brand/hero-bg.jpg"
+          alt=""
+          fill
+          className="object-cover opacity-40"
+          priority
+          sizes="100vw"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1A1A2E]/95 via-[#1A1A2E]/80 to-[#1A1A2E]/60" />
+      </div>
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
@@ -70,7 +80,7 @@ export function Hero() {
           <div className="relative flex justify-center lg:justify-end">
             <div className="relative w-full max-w-md lg:max-w-lg">
               <Image
-                src={logoPaths.bold}
+                src={logoPaths.mascotDuo}
                 alt="Diablito y Angelito de Pecado Celestial"
                 width={600}
                 height={600}
