@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Product } from "@/data/products";
 import { Button } from "@/components/ui/Button";
 import { useCart } from "@/lib/cart-context";
@@ -12,15 +13,6 @@ export function ProductCard({ product }: Props) {
   const { addItem, getItemQuantity } = useCart();
   const qty = getItemQuantity(product.id);
 
-  const emoji =
-    product.category === "ahumado"
-      ? "🍗"
-      : product.category === "curry"
-      ? "🍛"
-      : product.category === "dulce"
-      ? "🥜"
-      : "✨";
-
   return (
     <article className="group relative flex flex-col overflow-hidden rounded-2xl bg-white border border-[#e8dfd3] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
       {product.badge && (
@@ -29,12 +21,14 @@ export function ProductCard({ product }: Props) {
         </span>
       )}
 
-      <div className="relative aspect-[4/3] bg-gradient-to-br from-[#F8F1E9] to-[#f5e6e6] overflow-hidden">
-        <div className="absolute inset-0 flex items-center justify-center">
-          <span className="text-7xl opacity-80 group-hover:scale-110 transition-transform duration-500 drop-shadow-sm">
-            {emoji}
-          </span>
-        </div>
+      <div className="relative aspect-[4/3] overflow-hidden bg-[#F8F1E9]">
+        <Image
+          src={product.image}
+          alt={product.name}
+          fill
+          className="object-cover group-hover:scale-105 transition-transform duration-500"
+          sizes="(max-width: 768px) 100vw, 33vw"
+        />
       </div>
 
       <div className="flex flex-1 flex-col p-5">
