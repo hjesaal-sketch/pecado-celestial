@@ -19,7 +19,7 @@ export function Header() {
               alt={brand.name}
               width={160}
               height={42}
-              className="h-9 w-auto object-contain brightness-0 invert"
+              className="h-9 w-auto object-contain"
               priority
             />
           </Link>
