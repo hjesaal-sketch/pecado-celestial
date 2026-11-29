@@ -12,7 +12,7 @@ export function Hero() {
           src="/brand/hero-bg.jpg"
           alt=""
           fill
-          className="object-cover opacity-40"
+          className="object-cover opacity-60"
           priority
           sizes="100vw"
         />
