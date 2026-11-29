@@ -12,15 +12,18 @@ export function Hero() {
           src="/brand/hero-bg.jpg"
           alt=""
           fill
-          className="object-cover opacity-60"
+          className="object-cover opacity-70"
           priority
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1A1A2E]/60 via-[#1A1A2E]/40 to-transparent" />
+        {/* Overlay más suave */}
+        <div className="absolute inset-0 bg-[#1A1A2E]/40" />
+      </div>
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           
+          {/* Izquierda - Texto */}
           <div className="text-center lg:text-left space-y-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-[#C9A227]/40 bg-[#C9A227]/10 px-4 py-1.5 text-sm font-medium text-[#C9A227]">
               <span>😈</span>
@@ -76,6 +79,7 @@ export function Hero() {
             </div>
           </div>
 
+          {/* Derecha - Imagen */}
           <div className="relative flex justify-center lg:justify-end">
             <div className="relative w-full max-w-md lg:max-w-lg">
               <Image
