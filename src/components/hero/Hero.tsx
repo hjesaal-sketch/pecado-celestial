@@ -16,8 +16,7 @@ export function Hero() {
           priority
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1A1A2E]/95 via-[#1A1A2E]/80 to-[#1A1A2E]/60" />
-      </div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1A1A2E]/70 via-[#1A1A2E]/50 to-[#1A1A2E]/30" />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
